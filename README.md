@@ -26,9 +26,7 @@ An end-to-end SQL data aggregation, monthly budget-vs-actual margin variance ana
 
 ## Repository Contents
 
-* `model/` — Formula-linked Excel workbook (`.xlsx`) containing Executive Summary, Budget vs. Actuals, Service-Line Variance Bridge, What-If Recovery Model, and 13-Week Cash Forecast tabs.
-* `sql/` — SQL aggregation and reconciliation scripts (`.sql`) used to validate job-level totals against the general ledger.
-* `assets/` — High-resolution dashboard and model screenshots.
+* `13-Week-Cash-Flow-and-Margin-Variance-Model.xlsx` — Formula-linked Excel workbook (285 live formulas) containing Executive Summary, Budget vs. Actuals, Service-Line Variance Bridge, What-If Recovery Model, SQL Reconciliation Tie-Out, and 13-Week Cash Forecast tabs.
 
 ---
 
