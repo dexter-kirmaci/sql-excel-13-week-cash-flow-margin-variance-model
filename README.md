@@ -1,4 +1,5 @@
-[Kirmaci_Advisory_Project2_CashFlow_Variance (1).xlsx](https://github.com/user-attachments/files/35656221/Kirmaci_Advisory_Project2_CashFlow_Variance.1.xlsx)
+[13-Week-Cash-Flow-and-Margin-Variance-Model.xlsx.xlsx](https://github.com/user-attachments/files/35656343/13-Week-Cash-Flow-and-Margin-Variance-Model.xlsx.xlsx)
+
 # SQL & Excel 13-Week Cash-Flow & Margin Variance Model
 
 An end-to-end SQL data aggregation, monthly budget-vs-actual margin variance analysis, and 13-week rolling direct cash-flow forecast built for a Metro Vancouver strata and exterior maintenance firm (**Pacific Coast Exterior Care Ltd.** — *illustrative sample case study*).
