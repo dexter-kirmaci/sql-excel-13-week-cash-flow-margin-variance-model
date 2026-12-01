@@ -1,4 +1,4 @@
-[13-Week-Cash-Flow-and-Margin-Variance-Model.xlsx.xlsx](https://github.com/user-attachments/files/35656343/13-Week-Cash-Flow-and-Margin-Variance-Model.xlsx.xlsx)
+[13-Week-Cash-Flow-and-Margin-Variance-Model.xlsx](https://github.com/user-attachments/files/35656343/13-Week-Cash-Flow-and-Margin-Variance-Model.xlsx.xlsx)
 
 # SQL & Excel 13-Week Cash-Flow & Margin Variance Model
 
